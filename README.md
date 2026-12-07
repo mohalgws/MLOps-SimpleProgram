@@ -1,68 +1,43 @@
 
+# MLOps - Simple Python Program
 
-\# MLOps - Simple Python Program
+## Introduction
+A simple Python addition program created as part of the MLOps practical to understand Git, GitHub and version control.
 
+## Technologies Used
+- Python
+- Git
+- GitHub
+- Windows CMD
 
+## Python Program
 
-\## Introduction
+```python
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-This is a simple Python addition program created as part of
+print("Addition:", a + b)
+```
 
-the MLOps practical to understand Git and GitHub.
+## How to Run
 
+```bash
+python addition.py
+```
 
+## Sample Output
 
-\## Objective
+```text
+Enter first number: 10
+Enter second number: 20
+Addition: 30
+```
 
-\- Create a simple Python program.
-
-\- Learn basic Git commands.
-
-\- Upload a project to GitHub using CMD.
-
-\- Understand version control.
-
-
-
-\## Requirements
-
-\- Python 3
-
-\- Git
-
-
-
-\## How to Run
-
-Open CMD and execute:
-
-
-
-&#x20;   python addition.py
-
-
-
-\## Sample Output
-
-
-
-&#x20;   Enter first number: 10
-
-&#x20;   Enter second number: 20
-
-&#x20;   Addition: 30
-
-
-
-\## Author
-
-Mohal Gawas
-
-
-
-\## Course
-
-MSc Data Science - MLOps
+## Author
+- **Name:** Mohal Gawas
+- **Course:** MSc Data Science
+- **Subject:** MLOps
+- **University:** Goa University
 
 
 
